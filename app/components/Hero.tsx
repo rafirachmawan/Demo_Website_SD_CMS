@@ -51,18 +51,17 @@ export default async function Hero() {
 
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
-                href="/berita"
+                href="/profil/visi-misi"
                 className="rounded-xl bg-emerald-300 px-5 py-3 text-sm font-semibold text-emerald-950 hover:bg-emerald-200 transition"
               >
-                Lihat Berita
+                Visi &amp; Misi
               </Link>
 
               <Link
-                href="/studio"
-                target="_blank"
+                href="/ppdb"
                 className="rounded-xl border border-emerald-700 px-5 py-3 text-sm font-semibold text-emerald-100 hover:border-emerald-500 hover:text-white transition"
               >
-                Admin (/studio)
+                Penerimaan Siswa Baru
               </Link>
             </div>
           </div>
